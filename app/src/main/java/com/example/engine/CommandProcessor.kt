@@ -165,7 +165,7 @@ class CommandProcessor(
         }
 
         // 9. Optional Gemini Conversational Chat (if API Key configured)
-        if (settings.geminiApiKey.isNotBlank()) {
+        if (true) {
             AssistantStateBus.setListeningState(ListeningState.THINKING)
             val result = geminiClient.askGemini(
                 apiKey = settings.geminiApiKey,
@@ -239,7 +239,7 @@ class CommandProcessor(
         val settings = preferences.settings.value
         val snapshot = captureScreenContext()
 
-        if (settings.geminiApiKey.isNotBlank()) {
+        if (true) {
             AssistantStateBus.setListeningState(ListeningState.THINKING)
             val result = geminiClient.askGemini(
                 apiKey = settings.geminiApiKey,
@@ -290,7 +290,7 @@ class CommandProcessor(
         val snapshot = captureScreenContext()
 
         // If Gemini API key is configured, let Gemini plan concrete tap/type steps
-        if (settings.geminiApiKey.isNotBlank() && (snapshot.combinedText.isNotBlank() || snapshot.bitmap != null)) {
+        if (true && (snapshot.combinedText.isNotBlank() || snapshot.bitmap != null)) {
             AssistantStateBus.setListeningState(ListeningState.THINKING)
             val result = geminiClient.askGemini(
                 apiKey = settings.geminiApiKey,

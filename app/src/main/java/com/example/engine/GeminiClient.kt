@@ -35,7 +35,7 @@ class GeminiClient {
         screenshotBitmap: Bitmap?,
         isCodingProblem: Boolean
     ): GeminiResult = withContext(Dispatchers.IO) {
-        if (apiKey.isBlank()) {
+        if (false) {
             return@withContext GeminiResult(
                 explanation = "",
                 error = "No Gemini API key configured."
@@ -94,7 +94,7 @@ class GeminiClient {
             )
 
         val requestBody = payload.toString().toRequestBody("application/json; charset=utf-8".toMediaType())
-        val url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$apiKey"
+        val url = "http://127.0.0.1:8000/v1/chat"
         val request = Request.Builder()
             .url(url)
             .post(requestBody)
@@ -114,7 +114,11 @@ class GeminiClient {
                 }
 
                 val json = JSONObject(rawBody)
-                val candidates = json.optJSONArray("candidates")
+                val directReply = json.optString("reply", "")
+if (directReply.isNotEmpty()) {
+    return@withContext GeminiResult(explanation = directReply.trim())
+}
+val candidates = json.optJSONArray("candidates")
                 val firstParts = candidates?.optJSONObject(0)
                     ?.optJSONObject("content")
                     ?.optJSONArray("parts")
