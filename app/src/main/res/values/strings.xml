@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NovaVoice</string>
+    <string name="accessibility_service_description">Allows NovaVoice to read on-screen text and UI elements, tap controls, type text, and open or close apps based on your voice commands.</string>
+    <string name="notification_channel_name">NovaVoice Assistant</string>
+    <string name="notification_channel_description">Keeps continuous wake-word listening and floating overlay active.</string>
+    <string name="nav_home">Command</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_permissions">Setup</string>
+    <string name="nav_settings">Settings</string>
+    <string name="safety_mode_safe_title">With My Permission</string>
+    <string name="safety_mode_safe_desc">Shows planned screen actions in a floating card for confirmation before executing.</string>
+    <string name="safety_mode_full_title">You Have Full Permission</string>
+    <string name="safety_mode_full_desc">Executes screen taps, app launches, searches, and automations immediately.</string>
+</resources>

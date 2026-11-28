@@ -1,0 +1,6 @@
+{
+  "name": "NovaVoice",
+  "description": "Hands-free AI voice and screen-action assistant with custom wake word, safety modes, offline device automation, and optional Gemini multimodal coding & chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
