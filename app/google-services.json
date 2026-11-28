@@ -1,0 +1,23 @@
+{
+  "project_info": {
+    "project_number": "123456789000",
+    "project_id": "nova-ai-assistant",
+    "storage_bucket": "nova-ai-assistant.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789000:android:1234567890abcdef",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForGradleBuildOnly12345"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
